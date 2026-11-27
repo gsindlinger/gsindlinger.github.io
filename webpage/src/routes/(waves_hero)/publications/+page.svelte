@@ -35,12 +35,12 @@
 	@use '../../../lib/scss/_breakpoints' as *;
 
 	.page-content {
-		padding-top: 2rem;
-		padding-bottom: 4rem;
+		padding-top: 0.5rem;
+		padding-bottom: 2.5rem;
 	}
 
 	.year-section {
-		margin-bottom: 2.5rem;
+		margin-bottom: 1.25rem;
 	}
 
 	.year-label {
@@ -48,13 +48,13 @@
 		font-weight: 700;
 		color: var(--color--primary);
 		letter-spacing: 0.05em;
-		margin-bottom: 0.5rem;
-		padding-bottom: 0.4rem;
+		margin-bottom: 0;
+		padding-bottom: 0.25rem;
 		border-bottom: 2px solid rgba(var(--color--primary-rgb), 0.2);
 		display: inline-block;
 	}
 
 	.pub-list {
-		margin-top: 0.5rem;
+		margin-top: 0;
 	}
 </style>

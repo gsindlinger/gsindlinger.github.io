@@ -48,13 +48,13 @@
 	@use '../../scss/_breakpoints' as *;
 
 	#news {
-		padding: 1.5rem 0 2rem;
+		padding: 1rem 0 1.5rem;
 
 		h2 {
 			font-family: var(--font--title);
-			font-size: 1.8rem;
+			font-size: 1.4rem;
 			font-weight: 700;
-			margin-bottom: 2rem;
+			margin-bottom: 1rem;
 			color: var(--color--text);
 			position: relative;
 			display: inline-block;
@@ -62,10 +62,10 @@
 			&::after {
 				content: '';
 				position: absolute;
-				bottom: -6px;
+				bottom: -4px;
 				left: 0;
 				width: 100%;
-				height: 3px;
+				height: 2px;
 				background: linear-gradient(90deg, var(--color--primary) 0%, var(--color--secondary) 100%);
 				border-radius: 2px;
 			}
@@ -80,34 +80,29 @@
 
 	.news-item {
 		display: grid;
-		grid-template-columns: 140px 1fr;
+		grid-template-columns: 105px 1fr;
 		gap: 0.3rem;
-		padding: 0.9rem 0;
-		border-bottom: 1px solid rgba(var(--color--text-rgb), 0.08);
+		padding: 0.6rem 0;
 		align-items: baseline;
-
-		&:last-child {
-			border-bottom: none;
-		}
 
 		@include for-phone-only {
 			grid-template-columns: 1fr;
-			gap: 0.3rem;
+			gap: 0.1rem;
 		}
 	}
 
 	.date {
-		font-size: 0.85rem;
+		font-size: 0.78rem;
 		font-weight: 600;
-		color: var(--color--primary);
+		color: var(--color--text);
 		white-space: nowrap;
 		font-variant-numeric: tabular-nums;
 		letter-spacing: 0.01em;
 	}
 
 	.content {
-		font-size: 0.95rem;
-		line-height: 1.6;
+		font-size: 0.85rem;
+		line-height: 1.45;
 		color: var(--color--text);
 
 		p {
@@ -117,7 +112,7 @@
 		:global(a) {
 			color: var(--color--primary);
 			text-decoration: underline;
-			text-underline-offset: 3px;
+			text-underline-offset: 2px;
 
 			&:hover {
 				color: var(--color--secondary);
@@ -128,17 +123,17 @@
 	.attachments {
 		display: flex;
 		flex-wrap: wrap;
-		gap: 0.5rem;
-		margin-top: 0.5rem !important;
+		gap: 0.4rem;
+		margin-top: 0.3rem !important;
 	}
 
 	.attachment {
 		display: inline-flex;
 		align-items: center;
 		gap: 0.35rem;
-		font-size: 0.8rem;
+		font-size: 0.72rem;
 		font-weight: 600;
-		padding: 0.2rem 0.6rem;
+		padding: 0.1rem 0.5rem;
 		border: 1px solid rgba(var(--color--primary-rgb), 0.35);
 		border-radius: 999px;
 		text-decoration: none !important;

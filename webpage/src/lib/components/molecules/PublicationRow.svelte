@@ -122,7 +122,7 @@
 	.publication-row {
 		display: grid;
 		grid-template-columns: 180px 1fr;
-		padding: 1.5rem 0;
+		padding: 0.85rem 0;
 		border-bottom: 1px solid rgba(var(--color--text-rgb), 0.08);
 		align-items: start;
 		transition: background 0.2s ease;
@@ -180,7 +180,7 @@
 	.pub-content {
 		display: flex;
 		flex-direction: column;
-		gap: 0.4rem;
+		gap: 0.25rem;
 	}
 
 	.pub-title {
@@ -202,15 +202,15 @@
 	.pub-description {
 		font-size: 0.9rem;
 		color: rgba(var(--color--text-rgb), 0.8);
-		line-height: 1.6;
-		margin: 0.2rem 0 0;
+		line-height: 1.5;
+		margin: 0.1rem 0 0;
 	}
 
 	.pub-links {
 		display: flex;
 		flex-wrap: wrap;
 		gap: 0.5rem;
-		margin-top: 0.6rem;
+		margin-top: 0.4rem;
 	}
 
 	.pub-link {

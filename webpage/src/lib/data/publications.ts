@@ -22,7 +22,7 @@ export const publications: Publication[] = [
 		venueType: 'conference',
 		year: 2027,
 		description:
-			'Do influence functions applied to LLMs actually identify qualitatively relevant training samples? Using re-training with controlled data splits, we test GradSim, TrackStar, and K-FAC on linguistic phenomena and factual knowledge in GPT-2-type models trained on 68M to 5.6B tokens. They largely do — and the influential samples that do not directly contain the target property tend to surface "neighbouring" information related to it.',
+			'Do influence functions (IFs) applied to LLMs actually identify qualitatively relevant training samples? We tested this by retraining GPT-2-type models on controlled data splits, covering linguistic phenomena and factual knowledge. On average they do, though how often varies by setting. Qualitative analysis suggests that influential samples lacking the target property often contain "neighbouring" information related to it.',
 		links: {
 			paper: 'https://arxiv.org/abs/2611.34373'
 		},
