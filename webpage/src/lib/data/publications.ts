@@ -39,6 +39,6 @@ export const publications: Publication[] = [
 		links: {
 			paper: 'https://dl.acm.org/doi/10.1145/3625007.3627335'
 		},
-		authors: 'John Ziegler, Johannes Sindlinger, Marina Walther, Michael Gertz '
+		authors: 'John Ziegler, Johannes Gabriel Sindlinger, Marina Walther, Michael Gertz '
 	}
 ];
