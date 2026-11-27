@@ -14,6 +14,12 @@ export interface NewsItem {
 /** Newest first — add new entries at the top. */
 export const newsItems: NewsItem[] = [
 	{
+		date: 'Nov 27, 2026',
+		content:
+			'Our paper <em>Under the Influence – of What? A Controlled Evaluation of Influence Functions</em>, joint work with Arzu Burcu Güven, Rob van der Goot, and Anna Rogers, was accepted to the main conference of <strong>EACL 2027</strong>. We ask whether influence functions applied to LLMs actually identify qualitatively relevant training samples — they largely do, and the samples that do not directly contain the relevant property tend to surface "neighbouring" information related to it.',
+		links: [{ label: 'Preprint (arXiv)', href: 'https://arxiv.org/abs/2611.34373' }]
+	},
+	{
 		date: 'Oct 9, 2026',
 		content:
 			'Attended <a href="https://d3aconference.dk" target="_blank" rel="noopener noreferrer">D3A 4.0</a>, the Danish Digitalization, Data Science and AI conference, in Nyborg, Denmark. Presented a poster on our upcoming paper <em>Under the Influence – of What? A Controlled Evaluation of Influence Functions</em> (preprint soon) and gave a lightning talk on data attribution at the <a href="https://d3aconference.dk/interpretability-in-the-lab-and-in-the-wild/" target="_blank" rel="noopener noreferrer">Interpretability in the Lab and in the Wild</a> workshop.',

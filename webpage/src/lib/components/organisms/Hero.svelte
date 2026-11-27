@@ -36,10 +36,12 @@
 			the <a href="https://www.itu.dk"><strong>IT University of Copenhagen</strong></a> under the
 			supervision of <a href="https://annargrs.github.io"><strong>Anna Rogers</strong></a>. I work
 			on <strong>Data Attribution</strong> for <strong>Large Language Models</strong> — identifying
-			which training data is responsible for a model's outputs — with a focus on gradient-based
-			methods like <strong>Influence Functions</strong>, addressing both their
-			<strong>theoretical foundations</strong>
-			and practical <strong>applications</strong> in NLP.
+			which training data is responsible for a model's outputs — both as a tool for
+			<strong>interpretability</strong> and as a basis for <strong>copyright</strong> and
+			<strong>AI fairness</strong>. Currently, I'm most interested in bridging the
+			<strong>regulatory</strong>, <strong>economic</strong>, and <strong>technical</strong>
+			perspectives on the copyright issue of generative AI: which capabilities do proposed remuneration
+			schemes require, and can current methods provide them?
 		</p>
 		<p class="intro-text">
 			Additionally, since 2016, I'm an editor for <a href="https://www.mtb-news.de"
