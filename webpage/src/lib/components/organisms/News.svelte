@@ -76,6 +76,11 @@
 		display: flex;
 		flex-direction: column;
 		gap: 0;
+		max-height: 24rem;
+		overflow-y: auto;
+		padding-right: 0.75rem;
+		scrollbar-width: thin;
+		scrollbar-color: rgba(var(--color--text-rgb), 0.25) transparent;
 	}
 
 	.news-item {
