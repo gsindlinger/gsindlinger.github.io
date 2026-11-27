@@ -18,7 +18,7 @@ export const publications: Publication[] = [
 	{
 		title: 'Under the Influence – of What? A Controlled Evaluation of Influence Functions',
 		venue: 'EACL 2027 (Main Conference)',
-		venueShort: "EACL '27",
+		venueShort: "EACL '27 Main",
 		venueType: 'conference',
 		year: 2027,
 		description:
