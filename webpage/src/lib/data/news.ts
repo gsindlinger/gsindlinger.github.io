@@ -14,6 +14,12 @@ export interface NewsItem {
 /** Newest first — add new entries at the top. */
 export const newsItems: NewsItem[] = [
 	{
+		date: 'Dec 9, 2026',
+		content:
+			'New preprint: <em>Separating Ambiguity from Ignorance: Explaining Data Influence by Uncertainty Reduction</em>. We introduce data attribution by uncertainty reduction: the influence of a training example measured as the change in predictive uncertainty it induces.',
+		links: [{ label: 'Preprint (arXiv)', href: 'https://arxiv.org/abs/2612.15174' }]
+	},
+	{
 		date: 'Nov 27, 2026',
 		content:
 			'Our paper <em>Under the Influence – of What? A Controlled Evaluation of Influence Functions</em> was accepted to the main conference of <strong>EACL 2027</strong>.',
