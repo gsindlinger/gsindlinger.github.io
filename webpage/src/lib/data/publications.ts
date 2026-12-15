@@ -22,7 +22,7 @@ export const publications: Publication[] = [
 		venueType: 'preprint',
 		year: 2026,
 		description:
-			'We measure the influence of a training example as the change in predictive uncertainty its removal causes, and split it into an epistemic and an aleatoric part. The two can partially cancel for ambiguous queries.',
+			'We measure the influence of a training example as the change in predictive uncertainty its removal causes, and split it into an epistemic and an aleatoric part.',
 		links: {
 			paper: 'https://arxiv.org/abs/2612.15174'
 		},
